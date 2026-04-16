@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculateur ACP - Analyse en Composantes Principales</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/numeric@1.2.6/numeric.min.js"></script>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Calculateur d'Analyse en Composantes Principales (ACP)</h1>
+        
+        <div class="input-section">
+            <h2>Entrée des données</h2>
+            <div class="matrix-controls">
+                <label>Lignes: <input type="number" id="rows" min="2" max="10" value="3"></label>
+                <label>Colonnes: <input type="number" id="cols" min="2" max="10" value="3"></label>
+                <button id="generateMatrix">Générer la matrice</button>
+            </div>
+            
+            <div id="matrixInput"></div>
+            
+            <div class="example-buttons">
+                <button id="loadExample1">Exemple: Iris (simplifié)</button>
+                <button id="loadExample2">Exemple: Notes d'étudiants</button>
+            </div>
+            
+            <button id="calculatePCA" class="primary-btn">Calculer l'ACP</button>
+        </div>
+        
+        <div class="results-section" id="results" style="display: none;">
+            <h2>Résultats de l'ACP</h2>
+            
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="summary">Résumé</button>
+                <button class="tab-btn" data-tab="eigenvalues">Valeurs propres</button>
+                <button class="tab-btn" data-tab="loadings">Vecteurs propres (Loadings)</button>
+                <button class="tab-btn" data-tab="scores">Scores</button>
+                <button class="tab-btn" data-tab="plot">Graphique</button>
+            </div>
+            
+            <div id="summary" class="tab-content active"></div>
+            <div id="eigenvalues" class="tab-content"></div>
+            <div id="loadings" class="tab-content"></div>
+            <div id="scores" class="tab-content"></div>
+            <div id="plot" class="tab-content">
+                <div id="pcaPlot"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
