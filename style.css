@@ -181,3 +181,69 @@ tr:hover {
     margin: 10px 0;
     font-size: 16px;
 }
+
+/* Styles pour les grandes matrices */
+.matrix-table-container {
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.matrix-table {
+    border-collapse: collapse;
+    margin: 20px 0;
+    width: auto;
+    background: white;
+}
+
+.matrix-table input {
+    width: 70px;
+    padding: 6px;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 13px;
+    transition: border-color 0.3s;
+}
+
+.matrix-table input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+}
+
+.matrix-table input:hover {
+    border-color: #a0aec0;
+}
+
+/* Amélioration de l'affichage des résultats pour grandes matrices */
+#loadings table, #scores table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+#loadings th, #scores th,
+#loadings td, #scores td {
+    min-width: 80px;
+}
+
+/* Message d'avertissement pour les grandes matrices */
+.matrix-warning {
+    background: #fef5e7;
+    border-left: 4px solid #f39c12;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 4px;
+    color: #7d6608;
+}
+
+/* Amélioration de la performance visuelle */
+.tab-content {
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+#pcaPlot {
+    min-height: 400px;
+}

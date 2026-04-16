@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculateur ACP - Analyse en Composantes Principales</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.jsdelivr.net/npm/numeric@1.2.6/numeric.min.js"></script>
-    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <!-- Bibliothèques mathématiques -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/numeric/1.2.6/numeric.min.js"></script>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js" charset="utf-8"></script>
 </head>
 <body>
     <div class="container">
@@ -15,8 +16,8 @@
         <div class="input-section">
             <h2>Entrée des données</h2>
             <div class="matrix-controls">
-                <label>Lignes: <input type="number" id="rows" min="2" max="10" value="3"></label>
-                <label>Colonnes: <input type="number" id="cols" min="2" max="10" value="3"></label>
+                <label>Lignes: <input type="number" id="rows" min="2" max="20" value="3"></label>
+                <label>Colonnes: <input type="number" id="cols" min="2" max="20" value="3"></label>
                 <button id="generateMatrix">Générer la matrice</button>
             </div>
             
@@ -25,6 +26,9 @@
             <div class="example-buttons">
                 <button id="loadExample1">Exemple: Iris (simplifié)</button>
                 <button id="loadExample2">Exemple: Notes d'étudiants</button>
+                <button id="fillRandom">Remplir aléatoire</button>
+                <button id="fillZeros">Remplir zéros</button>
+                <button id="fillOnes">Remplir uns</button>
             </div>
             
             <button id="calculatePCA" class="primary-btn">Calculer l'ACP</button>
